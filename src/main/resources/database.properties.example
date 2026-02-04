@@ -1,0 +1,20 @@
+# Fichier de configuration exemple
+# Copiez ce fichier en database.properties et modifiez les valeurs
+
+# URL de la base de données
+# Format: jdbc:postgresql://host:port/nom_base
+db.url=jdbc:postgresql://localhost:5432/bd_poisson
+
+# Nom d'utilisateur PostgreSQL
+db.username=postgres
+
+# Mot de passe PostgreSQL
+# ⚠️ IMPORTANT: Ne commitez jamais ce fichier avec votre vrai mot de passe
+db.password=harena
+
+# Driver JDBC (ne pas modifier)
+db.driver=org.postgresql.Driver
+
+# Configuration avancée (optionnel)
+# Pour activer les logs SQL, décommentez:
+# db.logStatements=true
